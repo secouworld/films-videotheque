@@ -19,8 +19,16 @@ Application à concevoir pour cataloguer une vidéothèque personnelle.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+Les fonctionnalités d’application citées plus haut restent des pistes et ne
+sont pas implémentées dans ce dépôt. Les guides pratiques ci-dessous sont
+disponibles.
+
+## Guide pratique
+- [Organiser une vidéothèque locale avec Jellyfin](TUTORIEL.md)
+- [Fiche d’inventaire et de droits d’un média](docs/fiche-media.md)
+
+Les exemples sont textuels; aucun film, sous-titre ou fichier protégé n’est inclus.
 
 ## Classement et suivi
 
